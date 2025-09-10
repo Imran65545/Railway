@@ -1,0 +1,19 @@
+{
+  "name": "animexcite-agenda-worker",
+  "version": "1.0.0",
+  "description": "Agenda worker for AnimeXcite scheduled posts",
+  "main": "worker.js",
+  "type": "module",
+  "scripts": {
+    "start": "node worker.js",
+    "dev": "node -r dotenv/config worker.js dotenv_config_path=.env.local"
+  },
+  "dependencies": {
+    "agenda": "^5.0.0",
+    "mongoose": "^8.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
